@@ -11,8 +11,8 @@ def collect_palindromes():
             print(f"'{user_word}' is a palindrome! Saved.")
             palindromes.append(user_word)
         else:
+
             print(f"'{user_word}' is not a palindrome. Try another word.")
     print("First 5 palindromes entered:", palindromes)
-
 
 collect_palindromes()
